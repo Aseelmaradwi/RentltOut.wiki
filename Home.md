@@ -6,7 +6,7 @@ Welcome to the RentItOut project! This wiki will provide an overview of the appl
 
 
 # Table of Contents
-[Overview](https://github.com/Walaessam27/RentItOut-Project/wiki#1-overview)
-[Architecture](https://github.com/Walaessam27/RentItOut-Project/wiki#2-architecture)
-[Libraries](https://github.com/Walaessam27/RentItOut-Project/wiki#3-libraries)
-[Tools](https://github.com/Walaessam27/RentItOut-Project/wiki#4-tools)
+[Overview](https://github.com/Aseelmaradwi/RentItOut/wiki#1-overview)
+[Architecture](https://github.com/Aseelmaradwi/RentItOut/wiki#2-architecture)
+[Libraries](https://github.com/Aseelmaradwi/RentItOut/wiki#3-libraries)
+[Tools](https://github.com/Aseelmaradwi/RentItOut/wiki#4-tools)
