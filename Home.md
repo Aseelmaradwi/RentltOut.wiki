@@ -6,10 +6,11 @@ Welcome to the RentItOut project! This wiki will provide an overview of the appl
 
 
 # Table of Contents
-- [Overview](#overview)
-- [Architecture](#architecture)
-- [Libraries](#libraries)
-- [Tools](#tools)
+- [Overview](https://github.com/Aseelmaradwi/RentItOut/wiki#overview)
+- [Architecture](https://github.com/Aseelmaradwi/RentItOut/wiki#architecture)
+- [Libraries](https://github.com/Aseelmaradwi/RentItOut/wiki#libraries)
+- [Tools](https://github.com/Aseelmaradwi/RentItOut/wiki#tools)
+
 
 ***
 # 1. Overview
